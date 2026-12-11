@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>코코홀릭 개발기 #1 — 코스트코 할인상품을 한눈에 보는 앱을 만들며</title>
+<meta name="description" content="코스트코 할인상품과 인기 상품 가격, 지점별 휴무일을 한 화면에 모아 보여주는 앱 코코홀릭의 개발 기록 1편. 왜 만들었는지, 어떤 정보를 어떻게 정리했는지 정리했습니다.">
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+         max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; line-height: 1.75; color: #1b1b1b; background: #fff; }
+  h1 { font-size: 1.9rem; line-height: 1.4; margin-bottom: .4rem; }
+  .meta { color: #666; font-size: .9rem; margin-bottom: 2.2rem; }
+  h2 { font-size: 1.25rem; margin-top: 2.4rem; }
+  a { color: #0a5ad6; }
+  .cta { margin-top: 2.6rem; padding: 18px 20px; border: 1px solid #e3e3e3; border-radius: 12px; background: #fafafa; }
+  footer { margin-top: 3rem; font-size: .85rem; color: #777; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e8e8; background: #141414; }
+    .cta { background: #1c1c1c; border-color: #2e2e2e; }
+  }
+</style>
+</head>
+<body>
+<article>
+  <h1>코코홀릭 개발기 #1 — 코스트코 할인상품을 한눈에 보는 앱을 만들며</h1>
+  <p class="meta">2026년 12월 · 큐캠프(QCAMP)</p>
+
+  <p>코스트코에 장을 보러 가면 늘 같은 고민이 생깁니다. 이번 주에 뭐가 할인 중인지, 지난주보다 싸진 건지, 이 지점이 오늘 문을 여는지. 매대를 한 바퀴 돌면서 가격표를 하나하나 확인하고 나면 정작 사야 할 물건을 놓치기 일쑤였습니다.</p>
+
+  <p>그래서 만든 것이 <a href="https://www.cocoholic.com/">코코홀릭</a>입니다. 코스트코 할인상품과 인기 상품의 가격, 지점별 휴무일을 한 화면에 모아 보여주는 앱입니다. 장을 보러 가기 전에 살 목록을 정하고, 필요한 것만 사 오는 것이 목표입니다.</p>
+
+  <h2>왜 앱으로 만들었나</h2>
+  <p>할인 정보는 매주 바뀌고, 지점마다 재고와 적용 시점이 조금씩 다릅니다. 종이 전단이나 게시판 글은 한 번 보고 지나가면 끝이지만, 앱은 이번 주 정보를 계속 최신으로 보여줄 수 있습니다. 사용자가 직접 확인하러 가지 않아도 되는 것이 가장 큰 차이였습니다.</p>
+
+  <h2>지금 담고 있는 정보</h2>
+  <p>첫 버전에서는 세 가지에 집중했습니다. 이번 주 할인상품, 인기 상품의 가격 흐름, 그리고 지점별 휴무일입니다. 기능을 더 넣기보다, 장보기 직전에 실제로 확인하는 정보만 남기는 쪽을 택했습니다.</p>
+
+  <h2>다음 편에서 다룰 것</h2>
+  <p>2편에서는 할인 정보를 어떤 주기로 수집하고 검수하는지, 가격 표기가 지점마다 다를 때 어떻게 정리하는지를 다룰 예정입니다. 앱은 웹과 iOS, 안드로이드, 토스 미니앱에서 같은 정보를 보여주는 것을 목표로 하고 있습니다.</p>
+
+  <p class="cta">이번 주 코스트코 할인상품이 궁금하다면 — <a href="https://www.cocoholic.com/">코코홀릭에서 확인하기</a></p>
+</article>
+
+<footer>
+  <p>운영: ㈜큐캠프(QCAMP) · <a href="https://qcamp.co.kr">qcamp.co.kr</a></p>
+</footer>
+</body>
+</html>
